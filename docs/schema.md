@@ -79,7 +79,7 @@ Examples: Manor House Surgery (branch of Normanby Medical Centre) and Lagan Surg
 
 Middlesbrough Council is built out from primary sources (the council org chart you provided + the moderngov democratic-services record):
 
-- **Officer structure:** CEO Erik Scollay; five Corporate Directors (Field, Humble, Grabham, Benjamin, Horniman) and their heads of service. Children's directorate deferred (placeholder node).
+- **Officer structure:** CEO Erik Scollay; six Corporate Directors (Field, Humble, Grabham, Benjamin, Horniman, and Children's Services — Julie Longworth, interim) and their heads of service. Verified against the November 2026 organisation chart; the Children's directorate is now fully built.
 - **Political structure:** the nine-member Executive with portfolios — Cooke (Mayor/Chair), Storey (Deputy Mayor, Education & Culture), Rostron (Adult Social Care), Henman (Children's Services), Furness (Development), Gavigan (Environment & Sustainability), Walker (Finance), Blades (Neighbourhoods), Ryles (Public Health).
 - **Mayoral appointments** into the wider system (TVCA Cabinet, Live Well South Tees, Cleveland Police & Crime Panel, Middlesbrough Development Corporation, and regional/national bodies), tiered.
 
@@ -102,7 +102,7 @@ Middlesbrough Council is built out from primary sources (the council org chart y
 
 Each node records its source (shown as a link in the detail panel):
 
-- **Middlesbrough Council officer / senior leadership structure** — [Council organisation chart (June 2026 PDF)](https://www.middlesbrough.gov.uk/media/emzm1o33/organisation-chart-june26.pdf). This is the authoritative source for the full officer tree (CEO, Corporate Directors, Service Directors, Heads across all six directorates including Children's).
+- **Middlesbrough Council officer / senior leadership structure** — [Council organisation chart (November 2026 PDF)](https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf) — current; supersedes the June 2026 chart. This is the authoritative source for the full officer tree (CEO, Corporate Directors, Service Directors, Heads across all six directorates including Children's).
 - **Middlesbrough Executive / cabinet and portfolios** — [moderngov democratic-services record](https://middlesbrough.moderngov.co.uk/mgCommitteeDetails.aspx?ID=1146) and individual member pages.
 - **Primary Care Networks and GP practices** — RCVDA's "Tees Valley Primary Care Networks" dataset, sourced from [NHS NE&NC — Tees Valley PCNs](https://northeastnorthcumbria.nhs.uk/media/rl5ppbrf/tees-valley-pcns.pdf). 14 PCNs (each commissioned by the ICB, with Clinical Director noted) containing 80 GP practices; expand a PCN to see its practices.
 - **Redcar & Cleveland Borough Council officer structure** — [R&C Senior Management Structure (PDF)](https://www.redcar-cleveland.gov.uk/sites/default/files/2026-02/Senior%20Management%20Structure.pdf). Full officer tree, CEO Brian Archer down to service-manager level. Notes: the Director of Public Health is the **joint South Tees post held by Mark Adams** (legal name Christopher Mark Adams) — modelled as one shared node linked to both councils; **Victoria Wilson** (AD Commissioning & Social Care Resources) is dual-hatted across Children's and Adults, modelled once; several **Public Health posts are 50% shared services with Middlesbrough**.

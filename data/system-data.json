@@ -1034,17 +1034,17 @@
     "status": "confirmed",
     "org": "Middlesbrough Council",
     "subtype": "officer",
-    "person": "Annabel Bates",
+    "person": "",
     "portfolio": "",
-    "description": "",
+    "description": "Post held on an interim basis by Julie Longworth (as of November 2026).",
     "group": "Local government",
     "area": "E06000002",
     "area_label": "Middlesbrough",
     "ceremonial": "north-yorkshire",
-    "person_ref": "person:annabel-bates",
+    "person_ref": "person:julie-longworth",
     "appointed": {
-     "source": "https://www.middlesbrough.gov.uk/media/emzm1o33/organisation-chart-june26.pdf",
-     "as_of": null
+     "source": "https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf",
+     "as_of": "2026-11"
     }
    }
   },
@@ -1363,7 +1363,7 @@
   {
    "data": {
     "id": "MBC:SD-asc",
-    "label": "Service Director for Adult Social Care and Housing Solutions",
+    "label": "Head of Access and Safeguarding",
     "type": "Council internal",
     "tier": "local",
     "geography": "Middlesbrough",
@@ -1379,8 +1379,8 @@
     "ceremonial": "north-yorkshire",
     "person_ref": "person:ruth-musicka",
     "appointed": {
-     "source": "https://www.middlesbrough.gov.uk/media/emzm1o33/organisation-chart-june26.pdf",
-     "as_of": null
+     "source": "https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf",
+     "as_of": "2026-11"
     }
    }
   },
@@ -1411,7 +1411,7 @@
   {
    "data": {
     "id": "MBC:H-commmgr",
-    "label": "Commissioning Manager",
+    "label": "Head of Adult Social Care Commissioning",
     "type": "Council internal",
     "tier": "local",
     "geography": "Middlesbrough",
@@ -1427,8 +1427,8 @@
     "ceremonial": "north-yorkshire",
     "person_ref": "person:heather-weir",
     "appointed": {
-     "source": "https://www.middlesbrough.gov.uk/media/emzm1o33/organisation-chart-june26.pdf",
-     "as_of": null
+     "source": "https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf",
+     "as_of": "2026-11"
     }
    }
   },
@@ -1559,12 +1559,12 @@
     "type": "Council internal",
     "tier": "local",
     "geography": "Middlesbrough",
-    "status": "confirmed",
+    "status": "verify",
     "org": "Middlesbrough Council",
     "subtype": "officer",
     "person": "Catherine Cunningham",
     "portfolio": "",
-    "description": "",
+    "description": "Not shown on the November 2026 Middlesbrough organisation chart; confirm the post still exists.",
     "group": "Local government",
     "area": "E06000002",
     "area_label": "Middlesbrough",
@@ -1939,12 +1939,12 @@
     "type": "Council internal",
     "tier": "local",
     "geography": "Middlesbrough",
-    "status": "confirmed",
+    "status": "verify",
     "org": "Middlesbrough Council",
     "subtype": "officer",
     "person": "Mandy Davis",
     "portfolio": "",
-    "description": "",
+    "description": "Not shown on the November 2026 Middlesbrough organisation chart; confirm the post still exists.",
     "group": "Local government",
     "area": "E06000002",
     "area_label": "Middlesbrough",
@@ -15963,6 +15963,54 @@
     "ods": "",
     "postcode": "TS10 1TZ"
    }
+  },
+  {
+   "data": {
+    "id": "MBC:H-environment",
+    "label": "Head of Environment",
+    "type": "Council internal",
+    "tier": "local",
+    "geography": "Middlesbrough",
+    "status": "confirmed",
+    "org": "Middlesbrough Council",
+    "subtype": "officer",
+    "person": "",
+    "portfolio": "",
+    "description": "",
+    "group": "Local government",
+    "area": "E06000002",
+    "area_label": "Middlesbrough",
+    "ceremonial": "north-yorkshire",
+    "person_ref": "person:katie-bargewell",
+    "appointed": {
+     "source": "https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf",
+     "as_of": "2026-11"
+    }
+   }
+  },
+  {
+   "data": {
+    "id": "MBC:H-democratic",
+    "label": "Head of Democratic Services",
+    "type": "Council internal",
+    "tier": "local",
+    "geography": "Middlesbrough",
+    "status": "confirmed",
+    "org": "Middlesbrough Council",
+    "subtype": "officer",
+    "person": "",
+    "portfolio": "",
+    "description": "",
+    "group": "Local government",
+    "area": "E06000002",
+    "area_label": "Middlesbrough",
+    "ceremonial": "north-yorkshire",
+    "person_ref": "person:guy-close",
+    "appointed": {
+     "source": "https://www.middlesbrough.gov.uk/media/eyqo2iiq/organisation-chart-nov26.pdf",
+     "as_of": "2026-11"
+    }
+   }
   }
  ],
  "edges": [
@@ -26635,6 +26683,26 @@
     "target": "PRAC:55",
     "weight": 2
    }
+  },
+  {
+   "data": {
+    "id": "e1102",
+    "source": "MBC:H-environment",
+    "target": "MBC:CD-ECC",
+    "label": "reports to",
+    "kind": "officer",
+    "weight": 2
+   }
+  },
+  {
+   "data": {
+    "id": "e1103",
+    "source": "MBC:H-democratic",
+    "target": "MBC:CD-LCS",
+    "label": "reports to",
+    "kind": "officer",
+    "weight": 2
+   }
   }
  ],
  "sources": {
@@ -27086,7 +27154,7 @@
   },
   {
    "id": "person:claire-bailey",
-   "name": "Claire Bailey",
+   "name": "Clare Bailey",
    "kind": "officer"
   },
   {
@@ -27206,7 +27274,7 @@
   },
   {
    "id": "person:jeanette-savage",
-   "name": "Jeanette Savage",
+   "name": "Janette Savage",
    "kind": "officer"
   },
   {
@@ -27436,7 +27504,7 @@
   },
   {
    "id": "person:tracy-jeffs",
-   "name": "Tracy Jeffs",
+   "name": "Tracy Jelfs",
    "kind": "officer"
   },
   {
@@ -27667,6 +27735,21 @@
   {
    "id": "person:neil-wilson",
    "name": "Neil Wilson",
+   "kind": "officer"
+  },
+  {
+   "id": "person:julie-longworth",
+   "name": "Julie Longworth",
+   "kind": "officer"
+  },
+  {
+   "id": "person:katie-bargewell",
+   "name": "Katie Bargewell",
+   "kind": "officer"
+  },
+  {
+   "id": "person:guy-close",
+   "name": "Guy Close",
    "kind": "officer"
   }
  ]
